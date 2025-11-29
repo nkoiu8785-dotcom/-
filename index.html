@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=index4.html">
+    <title>NEON OUROBOROS - Redirecting...</title>
+    <style>
+        body {
+            background: #000;
+            color: #00f3ff;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .loading {
+            text-align: center;
+        }
+        .loading::after {
+            content: '...';
+            animation: dots 1.5s steps(4, end) infinite;
+        }
+        @keyframes dots {
+            0%, 20% { content: '.'; }
+            40% { content: '..'; }
+            60%, 100% { content: '...'; }
+        }
+    </style>
+</head>
+<body>
+    <div class="loading">
+        <h1>NEON OUROBOROS</h1>
+        <p>正在加载游戏</p>
+    </div>
+    <script>
+        // 如果自动跳转失败，手动跳转
+        setTimeout(() => {
+            window.location.href = 'index4.html';
+        }, 100);
+    </script>
+</body>
+</html>
+

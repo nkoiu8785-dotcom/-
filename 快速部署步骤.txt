@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════
+  GitHub Pages 快速部署步骤（5分钟完成）
+═══════════════════════════════════════════════════════
+
+【方法一：GitHub Desktop（最简单，推荐）】
+
+1. 下载 GitHub Desktop
+   → https://desktop.github.com/
+   → 安装并登录你的 GitHub 账户
+
+2. 创建新仓库
+   → File → New repository
+   → 名称：neon-ouroboros
+   → 选择一个本地文件夹
+   → Create repository
+
+3. 复制游戏文件
+   → 打开仓库文件夹
+   → 将 E:\CURSOR\网页测试\snack\ 里的所有文件复制进去
+   → 包括：index4.html, main.js, src/ 文件夹等
+
+4. 提交代码
+   → 回到 GitHub Desktop
+   → 左下角填写：Initial commit
+   → 点击 Commit to main
+   → 点击 Publish repository
+
+5. 启用 GitHub Pages
+   → 打开浏览器，访问你的仓库页面
+   → 点击 Settings → Pages
+   → Source: main 分支，/ (root) 文件夹
+   → Save
+
+6. 获取链接
+   → 等待 1-2 分钟
+   → 链接：https://你的用户名.github.io/neon-ouroboros/
+   → 分享给朋友！
+
+═══════════════════════════════════════════════════════
+
+【方法二：命令行（如果你熟悉 Git）】
+
+1. 在 GitHub 网站创建仓库
+   → github.com → New repository
+   → 名称：neon-ouroboros
+   → Public
+   → Create repository
+
+2. 在游戏文件夹执行：
+   
+   cd "E:\CURSOR\网页测试\snack"
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   git remote add origin https://github.com/你的用户名/neon-ouroboros.git
+   git push -u origin main
+
+3. 启用 GitHub Pages
+   → 仓库页面 → Settings → Pages
+   → Source: main, / (root)
+   → Save
+
+4. 访问链接
+   → https://你的用户名.github.io/neon-ouroboros/
+
+═══════════════════════════════════════════════════════
+
+【重要提示】
+
+✓ 确保仓库是 Public（公开）
+✓ 确保所有文件都上传了（特别是 src/ 文件夹）
+✓ 首次部署需要等待 5-10 分钟
+✓ 如果显示 404，多等一会儿再试
+
+═══════════════════════════════════════════════════════
+
+详细教程请查看：GitHub_Pages部署教程.md
+
